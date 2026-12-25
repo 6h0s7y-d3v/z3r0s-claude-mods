@@ -1,0 +1,11 @@
+{
+  "name": "z3r0s-claude-mods",
+  "owner": { "name": "6h0s7y-d3v" },
+  "plugins": [
+    {
+      "name": "rainbow-transcript",
+      "source": "./rainbow-transcript",
+      "description": "A rainbow terminal for Claude Code: rainbow replies, a gliding pixel ghost that acts out your session, a rainbow status line and the Rainbow color theme"
+    }
+  ]
+}
