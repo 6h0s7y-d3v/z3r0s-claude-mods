@@ -45,6 +45,6 @@ export async function startTheme($: EngineInterface): Promise<void> {
     .catch(() => {})
   const target = await themeTarget($)
   if (target && !(await isInstalled($, target))) {
-    $.ui.toast('rainbow-transcript: run /rainbow-theme to add the Rainbow colors')
+    $.ui.toast('r4inb0w-6h0s7: run /rainbow-theme to add the Rainbow colors')
   }
 }

@@ -1,4 +1,4 @@
-# rainbow-transcript
+# r4inb0w-6h0s7
 
 A very colorful, rainbow-everything terminal for Claude Code.
 
@@ -23,7 +23,7 @@ A very colorful, rainbow-everything terminal for Claude Code.
 At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install rainbow-transcript --marketplace 6h0s7y-d3v/z3r0s-claude-mods
+/plugin install r4inb0w-6h0s7 --marketplace 6h0s7y-d3v/z3r0s-claude-mods
 ```
 
 Answer `y` to add the marketplace, then pick a scope (user scope turns it on in every session). Then run `/rainbow-theme` and choose **Rainbow** in `/theme`.
@@ -31,7 +31,7 @@ Answer `y` to add the marketplace, then pick a scope (user scope turns it on in 
 From a shell:
 
 ```
-claude plugin install rainbow-transcript --marketplace 6h0s7y-d3v/z3r0s-claude-mods
+claude plugin install r4inb0w-6h0s7 --marketplace 6h0s7y-d3v/z3r0s-claude-mods
 ```
 
 In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `6h0s7y-d3v/z3r0s-claude-mods`, then Add plugin.

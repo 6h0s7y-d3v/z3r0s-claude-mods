@@ -14,7 +14,7 @@ async function spinnerAt($: any, on: any, props: any, columns: number, into: num
   setTick(0)
   const mount = (id: string) =>
     $.ui.mount({
-      plugin: 'rainbow-transcript',
+      plugin: 'r4inb0w-6h0s7',
       surface: 'terminal',
       viewport: { columns, rows: 40 },
       component: 'Spinner',
@@ -26,7 +26,7 @@ async function spinnerAt($: any, on: any, props: any, columns: number, into: num
   setTick(into)
   return mount('spin_into')
 }
-const BASE = { plugin: 'rainbow-transcript', surface: 'terminal', viewport: { columns: 120, rows: 40 } } as const
+const BASE = { plugin: 'r4inb0w-6h0s7', surface: 'terminal', viewport: { columns: 120, rows: 40 } } as const
 const BAND_PROPS = {
   hasSurvey: false, isCollapsed: false, isWorking: false, maxRows: 12, bodyColumns: 110,
   scroll: { top: 0, bodyRows: 12 }, view: {},

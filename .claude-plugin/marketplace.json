@@ -3,8 +3,8 @@
   "owner": { "name": "6h0s7y-d3v" },
   "plugins": [
     {
-      "name": "rainbow-transcript",
-      "source": "./rainbow-transcript",
+      "name": "r4inb0w-6h0s7",
+      "source": "./r4inb0w-6h0s7",
       "description": "A rainbow terminal for Claude Code: rainbow replies, a gliding pixel ghost that acts out your session, a rainbow status line and the Rainbow color theme"
     }
   ]

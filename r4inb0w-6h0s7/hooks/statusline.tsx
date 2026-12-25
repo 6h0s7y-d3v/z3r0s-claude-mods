@@ -7,8 +7,8 @@ import { readSignals } from './signals'
 type Els = ElementTable<'terminal'>
 
 // The ghost's two frame counters (the same state the spinner and band tick).
-const tick = atom({ plugin: 'rainbow-transcript', key: 'tick' } as const, 0)
-const napTick = atom({ plugin: 'rainbow-transcript', key: 'napTick' } as const, 0)
+const tick = atom({ plugin: 'r4inb0w-6h0s7', key: 'tick' } as const, 0)
+const napTick = atom({ plugin: 'r4inb0w-6h0s7', key: 'napTick' } as const, 0)
 
 /**
  * The rainbow status line: folder, branch, model, clock, context, quota and

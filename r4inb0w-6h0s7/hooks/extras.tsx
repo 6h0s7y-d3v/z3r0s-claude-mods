@@ -9,11 +9,11 @@ import { lookAt, noteMode, noteTurnEnd, readSignals } from './signals'
 type Els = ElementTable<'terminal'>
 
 // One counter the spinner reads: each write redraws it, so the rainbow moves.
-const tick = atom({ plugin: 'rainbow-transcript', key: 'tick' } as const, 0)
+const tick = atom({ plugin: 'r4inb0w-6h0s7', key: 'tick' } as const, 0)
 // A slower counter for the napping ghost, so an idle session redraws rarely.
-const napTick = atom({ plugin: 'rainbow-transcript', key: 'napTick' } as const, 0)
+const napTick = atom({ plugin: 'r4inb0w-6h0s7', key: 'napTick' } as const, 0)
 // When the person last typed in the prompt: wakes the napping ghost.
-const wokeAt = atom({ plugin: 'rainbow-transcript', key: 'wokeAt' } as const, 0)
+const wokeAt = atom({ plugin: 'r4inb0w-6h0s7', key: 'wokeAt' } as const, 0)
 
 const NAP_MS = 450
 /** A failed command frightens the ghost for this long. */

@@ -4,7 +4,7 @@ import { freshSignals } from '../hooks/signals'
 import type { Signals } from '../hooks/signals'
 import { clock, levelColor, shortPath } from '../hooks/statusline'
 
-const BASE = { plugin: 'rainbow-transcript', surface: 'terminal', viewport: { columns: 140, rows: 40 } } as const
+const BASE = { plugin: 'r4inb0w-6h0s7', surface: 'terminal', viewport: { columns: 140, rows: 40 } } as const
 const LINE = { text: null, isManaged: false, isWorking: false, maxRows: 3, columns: 140 }
 
 function answer(on: any, sig: Partial<Signals>): void {

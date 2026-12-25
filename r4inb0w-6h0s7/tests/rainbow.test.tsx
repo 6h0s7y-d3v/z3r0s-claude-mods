@@ -1,6 +1,6 @@
 import { expect, test } from 'claude-code/testing'
 
-const BASE = { plugin: 'rainbow-transcript', viewport: { columns: 100, rows: 40 } } as const
+const BASE = { plugin: 'r4inb0w-6h0s7', viewport: { columns: 100, rows: 40 } } as const
 
 const REPLY = [
   '## Done',

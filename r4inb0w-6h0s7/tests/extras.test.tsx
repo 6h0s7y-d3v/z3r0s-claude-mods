@@ -1,6 +1,6 @@
 import { expect, test } from 'claude-code/testing'
 
-const BASE = { plugin: 'rainbow-transcript', surface: 'terminal', viewport: { columns: 100, rows: 40 } } as const
+const BASE = { plugin: 'r4inb0w-6h0s7', surface: 'terminal', viewport: { columns: 100, rows: 40 } } as const
 
 test('the spinner word is drawn letter by letter in rainbow, with elapsed time', async ($, on) => {
   on('clock.now', () => ({ value: 5000 }) as never)

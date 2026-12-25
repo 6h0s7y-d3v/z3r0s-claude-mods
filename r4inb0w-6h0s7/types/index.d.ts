@@ -19,6 +19,6 @@ export type Signals = {
 
 declare module 'claude-code' {
   interface PluginState {
-    'rainbow-transcript': { tick: Tick; napTick: Tick; wokeAt: number; signals: Signals }
+    'r4inb0w-6h0s7': { tick: Tick; napTick: Tick; wokeAt: number; signals: Signals }
   }
 }

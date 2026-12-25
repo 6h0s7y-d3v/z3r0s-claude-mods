@@ -4,7 +4,7 @@ A collection of mods for [Claude Code](https://claude.com/claude-code), each in 
 
 | Mod | What it does |
 | --- | --- |
-| [rainbow-transcript](./rainbow-transcript) | A rainbow terminal: rainbow replies and code boxes, a gliding pixel ghost that acts out your session, a rainbow status line and the Rainbow color theme |
+| [r4inb0w-6h0s7](./r4inb0w-6h0s7) | A rainbow terminal: rainbow replies and code boxes, a gliding pixel ghost that acts out your session, a rainbow status line and the Rainbow color theme |
 
 ## Install a mod
 

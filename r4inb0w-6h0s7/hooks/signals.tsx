@@ -54,7 +54,7 @@ export function freshSignals(): Signals {
   }
 }
 
-export const signalsAtom = atom({ plugin: 'rainbow-transcript', key: 'signals' } as const, freshSignals())
+export const signalsAtom = atom({ plugin: 'r4inb0w-6h0s7', key: 'signals' } as const, freshSignals())
 
 /** The signals as they stand, for a drawing (which redraws when they change). */
 export async function readSignals($: EngineInterface): Promise<Signals> {

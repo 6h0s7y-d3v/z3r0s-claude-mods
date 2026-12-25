@@ -2,7 +2,7 @@ import { expect, test } from 'claude-code/testing'
 
 import { glide, lift } from '../hooks/critter'
 
-const BASE = { plugin: 'rainbow-transcript', surface: 'terminal', viewport: { columns: 100, rows: 40 } } as const
+const BASE = { plugin: 'r4inb0w-6h0s7', surface: 'terminal', viewport: { columns: 100, rows: 40 } } as const
 
 async function spinner($: any, mode: string, columns = 100) {
   return $.ui.mount({
@@ -32,7 +32,7 @@ async function spinnerAt($: any, on: any, props: any, columns: number, into: num
   setTick(0)
   const mount = (id: string) =>
     $.ui.mount({
-      plugin: 'rainbow-transcript',
+      plugin: 'r4inb0w-6h0s7',
       surface: 'terminal',
       viewport: { columns, rows: 40 },
       component: 'Spinner',
